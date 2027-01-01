@@ -1,4 +1,4 @@
-# NHL 2002 - XBE Recomp
+# XBE Hockey 2002 - Xbox Static Recompilation
 
 An unofficial native PC port of the original Xbox version of NHL 2002 NTSC USA version, with extended graphics options and other enhancements.
 
